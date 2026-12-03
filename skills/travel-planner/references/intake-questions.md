@@ -22,7 +22,7 @@ If the traveler already gave some answers — in their first message, or in
 a written brief — don't ask those again; ask only for what's missing. If they
 said "pick for me", "don't ask", or otherwise asked for a plan without
 questions, ask nothing: use the defaults below and record each one, and
-plan every city with the planning loop's pick-for-me defaults
+plan every city in the planning loop's pick-for-me mode
 (`city-planning-loop.md`). The one exception is cities and dates: they
 have no default, so if either is missing, ask for just those and nothing
 else.
@@ -116,6 +116,8 @@ pick-for-me mode; for help with where to eat, the default there is
 
 As soon as the outline is known, write the plan file (per
 `output-format-spec.md`): frontmatter with the `cities` list (each
-`status: outlined`), and every day heading with only the rows an
-`outlined` day may hold. Nothing is researched yet. Writing now means an interrupted session loses none of these answers,
-and the per-city loop (`city-planning-loop.md`) picks up from the file.
+`status: outlined`) and `pick_for_me` (`true` if the traveler asked for a
+plan without questions, otherwise `false`), and every day heading with only
+the rows an `outlined` day may hold. Nothing is researched yet. Writing now
+means an interrupted session loses none of these answers, and the per-city
+loop (`city-planning-loop.md`) picks up from the file.
