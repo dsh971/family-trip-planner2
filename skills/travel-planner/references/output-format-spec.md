@@ -34,7 +34,8 @@ The `.md` → `.ics` converter reads **only**:
 - The GFM table immediately following each day heading.
 
 It does **not** read `travelers`, `pacing_windows`, `naps_on_the_go`,
-`meal_help`, `cities`, `lodging`, or any prose section. Frontmatter values may be double-quoted, single-quoted, or bare,
+`meal_help`, `pick_for_me`, `cities`, `lodging`, or any prose section.
+Frontmatter values may be double-quoted, single-quoted, or bare,
 with an optional trailing `# comment`. Those fields exist for the research/planning process and for the
 human reading the document — adding new frontmatter fields or prose sections
 later is always safe and will never break the converter, as long as the
@@ -78,6 +79,7 @@ pacing_windows:
     blocking: true
 naps_on_the_go: false        # can the nap happen in a stroller/car/carrier? false when not asked
 meal_help: every_meal        # every_meal | standouts | none — help with where to eat
+pick_for_me: false           # true | false — skip questions (city-planning-loop.md); else false
 cities:                      # one entry per stop, in travel order
   - name: "Lilliput"
     start_date: 2026-11-10
