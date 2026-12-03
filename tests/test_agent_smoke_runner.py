@@ -26,6 +26,7 @@ start_date: 2027-03-15
 end_date: 2027-03-15
 timezone: "America/Los_Angeles"
 meal_help: every_meal
+pick_for_me: true
 cities:
   - name: "San Diego"
     start_date: 2027-03-15
@@ -138,6 +139,11 @@ class RunAgentTest(unittest.TestCase):
         result = self.run_one("claude-code", FakeRunner(GOOD_PLAN.replace("meal_help: every_meal\n", "")))
         self.assertEqual(result.status, "fail")
         self.assertIn("meal_help", result.detail)
+
+    def test_plan_without_pick_for_me_fails(self):
+        result = self.run_one("claude-code", FakeRunner(GOOD_PLAN.replace("pick_for_me: true\n", "")))
+        self.assertEqual(result.status, "fail")
+        self.assertIn("pick_for_me", result.detail)
 
     def test_copied_skill_scripts_are_read_only(self):
         result = self.run_one("cursor", FakeRunner(plan_text=None))

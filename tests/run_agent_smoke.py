@@ -141,7 +141,8 @@ def remove_workspace(workspace: str) -> None:
 
 def evaluate_plan(path: str) -> list[str]:
     """Structural checks only: the plan checker's rules plus the must-visit
-    place, a Chosen for you record, planned cities, and every-meal help."""
+    place, a Chosen for you record, planned cities, every-meal help, and
+    pick-for-me recorded."""
     if not os.path.isfile(path):
         return [f"no plan file written at {path}"]
     with open(path, encoding="utf-8-sig") as f:
@@ -161,6 +162,8 @@ def evaluate_plan(path: str) -> list[str]:
         failures.append("not every city is marked planned")
     if md_to_ics.frontmatter_value(frontmatter, "meal_help") != "every_meal":
         failures.append("meal_help is not every_meal")
+    if md_to_ics.frontmatter_value(frontmatter, "pick_for_me") != "true":
+        failures.append("pick_for_me is not true")
     return failures
 
 
