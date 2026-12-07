@@ -29,6 +29,7 @@ pacing_windows:
     blocking: true
 naps_on_the_go: false
 meal_help: every_meal
+pick_for_me: false
 cities:
   - name: "Lilliput"
     start_date: 2026-11-10

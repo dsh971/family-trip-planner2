@@ -43,7 +43,7 @@ read the rest in.
 2. **Write the outline.** Right after intake, write the plan file per
    `references/output-format-spec.md` and "Right after intake" in
    `references/intake-questions.md` — every city `status: outlined`, every day
-   heading present with only its fixed rows. Save as
+   heading present with only its fixed rows, and `pick_for_me`. Save as
    `<a reasonable filename>.md` where the traveler said, or in the current
    working directory if they didn't, and tell them the path. Don't ask
    where — that would cost another turn. Never overwrite an existing file:
@@ -59,8 +59,10 @@ read the rest in.
    — its discovery commands need a Google Places key (see that doc).
    Schedule per `references/itinerary-and-pacing.md`,
    write short descriptions per `references/preview-content-rules.md`, and save
-   the city before starting the next one. If the traveler asked you to pick
-   for them, use the planning loop's pick-for-me defaults instead of asking.
+   the city before starting the next one. In pick-for-me mode — asked for
+   now, or saved in the plan by an earlier session; "Pick-for-me mode" in
+   `references/city-planning-loop.md` says exactly when it's on — use that
+   section's defaults instead of asking.
 
    **Check before every save.** Before saving each city, and before handing
    over the finished plan, run:

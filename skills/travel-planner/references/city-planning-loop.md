@@ -11,8 +11,21 @@ Research fills in around them; it doesn't replace them.
 
 ## Pick-for-me mode
 
-When the traveler asked for a plan without being asked questions ("pick for
-me", "don't ask"), every point below where the traveler would decide uses
+Pick-for-me mode is on when the traveler asks for a plan without being asked
+questions ("pick for me", "don't ask"), or when the plan's frontmatter says
+`pick_for_me: true` and the traveler hasn't said otherwise in this session —
+what they say now wins over the file. Only `true` turns it on; `false`, any
+other value, or no field at all means off.
+
+The plan's `pick_for_me` field keeps the mode for later sessions. Intake
+writes it. When the traveler turns the mode on or off for the rest of the
+trip ("pick everything from here", "stop asking", "ask me again"), update
+the field in the plan file right away, before going on, and tell them you
+did. A request about one decision ("you pick the restaurant") doesn't
+change the field: use that decision's default below and carry on. Defaults
+already applied stay until the traveler changes them.
+
+In pick-for-me mode, every point below where the traveler would decide uses
 its default instead, and each default you apply is recorded under "Open
 Questions for the Traveler" so they can change it later:
 
